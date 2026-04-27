@@ -162,8 +162,6 @@ rootCA.pem
 verificationCert.pem
 ```
 
-> Los certificados y claves generados durante el laboratorio no deben subirse al repositorio.
-
 ---
 
 ## Política de AWS IoT
