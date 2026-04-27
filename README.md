@@ -401,7 +401,6 @@ Este proyecto demuestra conocimientos prácticos en:
 - Gestión de políticas y permisos en AWS.
 - Automatización de flujos de registro mediante AWS Lambda.
 - Integración entre IoT Core, IAM, Lambda y Thing Shadows.
-- Buenas prácticas para preparar un proyecto técnico publicable en GitHub.
 
 ---
 
